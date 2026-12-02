@@ -4,51 +4,6 @@ PRODID:-//github.com/rianjs/ical.net//NONSGML ical.net 4.0//EN
 VERSION:2.0
 X-WR-CALNAME:Radarr Movies Calendar
 BEGIN:VEVENT
-CATEGORIES:Imagine Entertainment
-DESCRIPTION:Following the death of his father\, Jay Gardiner goes diving o
- ff the central Coast of California in search of his remains\, but is swal
- lowed by a massive sperm whale. While trapped inside its belly with only 
- one hour of oxygen left\, Jay comes to realize that the hard-earned lesso
- ns his father imparted may be the key to his escape.
-DTEND;VALUE=DATE:20261015
-DTSTAMP:20261201T050434Z
-DTSTART;VALUE=DATE:20261014
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Whalefall (Theatrical Release)
-UID:Radarr_movie_2915_cinemas
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Imagine Entertainment
-DESCRIPTION:Following the death of his father\, Jay Gardiner goes diving o
- ff the central Coast of California in search of his remains\, but is swal
- lowed by a massive sperm whale. While trapped inside its belly with only 
- one hour of oxygen left\, Jay comes to realize that the hard-earned lesso
- ns his father imparted may be the key to his escape.
-DTEND;VALUE=DATE:20261202
-DTSTAMP:20261201T050434Z
-DTSTART;VALUE=DATE:20261201
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Whalefall (Digital Release)
-UID:Radarr_movie_2915_digital
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Imagine Entertainment
-DESCRIPTION:Following the death of his father\, Jay Gardiner goes diving o
- ff the central Coast of California in search of his remains\, but is swal
- lowed by a massive sperm whale. While trapped inside its belly with only 
- one hour of oxygen left\, Jay comes to realize that the hard-earned lesso
- ns his father imparted may be the key to his escape.
-DTEND;VALUE=DATE:20270113
-DTSTAMP:20261201T050434Z
-DTSTART;VALUE=DATE:20270112
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Whalefall (Physical Release)
-UID:Radarr_movie_2915_physical
-END:VEVENT
-BEGIN:VEVENT
 CATEGORIES:Legendary Pictures
 DESCRIPTION:Nearly two decades after he seized control of the Imperium\, P
  aul Atreides is now a ruthless Emperor\, and must face the consequences o
@@ -59,7 +14,7 @@ DESCRIPTION:Nearly two decades after he seized control of the Imperium\, P
  close in\, Paul must confront the true cost of power and the fate of thos
  e he loves the most.
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261201T050434Z
+DTSTAMP:20261202T050439Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -75,7 +30,7 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chi
  f disaster\, escalating through human conflict into a tragedy of cosmic p
  roportions.
 DTEND;VALUE=DATE:20260716
-DTSTAMP:20261201T050434Z
+DTSTAMP:20261202T050439Z
 DTSTART;VALUE=DATE:20260715
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -91,7 +46,7 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chi
  f disaster\, escalating through human conflict into a tragedy of cosmic p
  roportions.
 DTEND;VALUE=DATE:20261014
-DTSTAMP:20261201T050434Z
+DTSTAMP:20261202T050439Z
 DTSTART;VALUE=DATE:20261013
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -107,7 +62,7 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chi
  f disaster\, escalating through human conflict into a tragedy of cosmic p
  roportions.
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261201T050434Z
+DTSTAMP:20261202T050439Z
 DTSTART;VALUE=DATE:20261209
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -122,7 +77,7 @@ DESCRIPTION:An impulsive and unconventional teenage girl named Billie disc
  led Hexe. Forced to team up with her cautious mother\, Alice\, they uncov
  er family mysteries that could change the world of witches forever.
 DTEND;VALUE=DATE:20261126
-DTSTAMP:20261201T050434Z
+DTSTAMP:20261202T050439Z
 DTSTART;VALUE=DATE:20261125
 SEQUENCE:0
 STATUS:CONFIRMED
