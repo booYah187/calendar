@@ -14,7 +14,7 @@ DESCRIPTION:Nearly two decades after he seized control of the Imperium\, P
  close in\, Paul must confront the true cost of power and the fate of thos
  e he loves the most.
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261202T050439Z
+DTSTAMP:20261203T050436Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:0
 STATUS:TENTATIVE
@@ -30,7 +30,7 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chi
  f disaster\, escalating through human conflict into a tragedy of cosmic p
  roportions.
 DTEND;VALUE=DATE:20260716
-DTSTAMP:20261202T050439Z
+DTSTAMP:20261203T050436Z
 DTSTART;VALUE=DATE:20260715
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -46,7 +46,7 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chi
  f disaster\, escalating through human conflict into a tragedy of cosmic p
  roportions.
 DTEND;VALUE=DATE:20261014
-DTSTAMP:20261202T050439Z
+DTSTAMP:20261203T050436Z
 DTSTART;VALUE=DATE:20261013
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -62,26 +62,11 @@ DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chi
  f disaster\, escalating through human conflict into a tragedy of cosmic p
  roportions.
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261202T050439Z
+DTSTAMP:20261203T050436Z
 DTSTART;VALUE=DATE:20261209
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:Hope (Physical Release)
 UID:Radarr_movie_3047_physical
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Walt Disney Animation Studios
-DESCRIPTION:An impulsive and unconventional teenage girl named Billie disc
- overs secret magical abilities which\, once unleashed\, hurtle her into a
-  spectacle-filled journey out of suburbia and into a vast witch realm cal
- led Hexe. Forced to team up with her cautious mother\, Alice\, they uncov
- er family mysteries that could change the world of witches forever.
-DTEND;VALUE=DATE:20261126
-DTSTAMP:20261202T050439Z
-DTSTART;VALUE=DATE:20261125
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Hexed (Theatrical Release)
-UID:Radarr_movie_3098_cinemas
 END:VEVENT
 END:VCALENDAR
