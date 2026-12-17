@@ -14,60 +14,12 @@ DESCRIPTION:Nearly two decades after he seized control of the Imperium\, P
  close in\, Paul must confront the true cost of power and the fate of thos
  e he loves the most.
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261216T050438Z
+DTSTAMP:20261217T050447Z
 DTSTART;VALUE=DATE:20261215
 SEQUENCE:0
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 SUMMARY:Dune: Part Three (Theatrical Release)
 UID:Radarr_movie_1233_cinemas
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Forged Films
-DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chi
- ef Bum-seok and officer Sung-ae are called to investigate a mysterious cr
- eature wreaking havoc on the community. But all is not as it seems\, and 
- perceptions can be misleading. What begins as ignorance plants the seed o
- f disaster\, escalating through human conflict into a tragedy of cosmic p
- roportions.
-DTEND;VALUE=DATE:20260716
-DTSTAMP:20261216T050438Z
-DTSTART;VALUE=DATE:20260715
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Hope (Theatrical Release)
-UID:Radarr_movie_3047_cinemas
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Forged Films
-DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chi
- ef Bum-seok and officer Sung-ae are called to investigate a mysterious cr
- eature wreaking havoc on the community. But all is not as it seems\, and 
- perceptions can be misleading. What begins as ignorance plants the seed o
- f disaster\, escalating through human conflict into a tragedy of cosmic p
- roportions.
-DTEND;VALUE=DATE:20261014
-DTSTAMP:20261216T050438Z
-DTSTART;VALUE=DATE:20261013
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Hope (Digital Release)
-UID:Radarr_movie_3047_digital
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:Forged Films
-DESCRIPTION:In the remote South Korean village of Hope Harbor\, police chi
- ef Bum-seok and officer Sung-ae are called to investigate a mysterious cr
- eature wreaking havoc on the community. But all is not as it seems\, and 
- perceptions can be misleading. What begins as ignorance plants the seed o
- f disaster\, escalating through human conflict into a tragedy of cosmic p
- roportions.
-DTEND;VALUE=DATE:20261210
-DTSTAMP:20261216T050438Z
-DTSTART;VALUE=DATE:20261209
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Hope (Physical Release)
-UID:Radarr_movie_3047_physical
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Warner Bros. Pictures
@@ -75,7 +27,7 @@ DESCRIPTION:The most powerful man in the world embarks on a frantic missio
  n to prove he is humanity's savior before the disaster he's unleashed des
  troys everything.
 DTEND;VALUE=DATE:20261001
-DTSTAMP:20261216T050438Z
+DTSTAMP:20261217T050447Z
 DTSTART;VALUE=DATE:20260930
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -88,7 +40,7 @@ DESCRIPTION:The most powerful man in the world embarks on a frantic missio
  n to prove he is humanity's savior before the disaster he's unleashed des
  troys everything.
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261216T050438Z
+DTSTAMP:20261217T050447Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:0
 STATUS:CONFIRMED
