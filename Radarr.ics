@@ -4,30 +4,12 @@ PRODID:-//github.com/rianjs/ical.net//NONSGML ical.net 4.0//EN
 VERSION:2.0
 X-WR-CALNAME:Radarr Movies Calendar
 BEGIN:VEVENT
-CATEGORIES:Legendary Pictures
-DESCRIPTION:Nearly two decades after he seized control of the Imperium\, P
- aul Atreides is now a ruthless Emperor\, and must face the consequences o
- f his reign as old allies return\, terrifying new threats emerge\, and be
- trayal lurks in every shadow. Haunted by visions of Imperial collapse and
-  the reappearance of his long-lost love\, Paul is drawn into a sweeping c
- onspiracy\, with Chani at the heart of its unfolding mystery. As enemies 
- close in\, Paul must confront the true cost of power and the fate of thos
- e he loves the most.
-DTEND;VALUE=DATE:20261216
-DTSTAMP:20261222T050439Z
-DTSTART;VALUE=DATE:20261215
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Dune: Part Three (Theatrical Release)
-UID:Radarr_movie_1233_cinemas
-END:VEVENT
-BEGIN:VEVENT
 CATEGORIES:Warner Bros. Pictures
 DESCRIPTION:The most powerful man in the world embarks on a frantic missio
  n to prove he is humanity's savior before the disaster he's unleashed des
  troys everything.
 DTEND;VALUE=DATE:20261001
-DTSTAMP:20261222T050439Z
+DTSTAMP:20261223T050439Z
 DTSTART;VALUE=DATE:20260930
 SEQUENCE:0
 STATUS:CONFIRMED
@@ -40,11 +22,24 @@ DESCRIPTION:The most powerful man in the world embarks on a frantic missio
  n to prove he is humanity's savior before the disaster he's unleashed des
  troys everything.
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261222T050439Z
+DTSTAMP:20261223T050439Z
 DTSTART;VALUE=DATE:20261229
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:Digger (Digital Release)
 UID:Radarr_movie_3048_digital
+END:VEVENT
+BEGIN:VEVENT
+CATEGORIES:Warner Bros. Pictures
+DESCRIPTION:The most powerful man in the world embarks on a frantic missio
+ n to prove he is humanity's savior before the disaster he's unleashed des
+ troys everything.
+DTEND;VALUE=DATE:20270414
+DTSTAMP:20261223T050439Z
+DTSTART;VALUE=DATE:20270413
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Digger (Physical Release)
+UID:Radarr_movie_3048_physical
 END:VEVENT
 END:VCALENDAR
